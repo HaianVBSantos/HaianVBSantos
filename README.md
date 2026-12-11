@@ -11,7 +11,7 @@ Integrações, observabilidade e testes automatizados, com visão de produto e d
 
 ### Sobre mim
 
-- 🏥 Analista Desenvolvedor no time de **Integração** da Mobilemed: observabilidade, integrações e automação de testes.
+- 🏥 Analista Desenvolvedor de **Integrações em saúde**: observabilidade, integrações e automação de testes.
 - 🔌 Antes, QA e PO em fintech: integrações via API com bancos e administradoras, jornadas de consórcio e crédito.
 - 🤖 Automação E2E e de API com **Playwright + TypeScript**, rodando em CI.
 - 📚 Estudando agora: **Node.js, NestJS e Jest**. Depois, IA aplicada a integrações e qualidade.
